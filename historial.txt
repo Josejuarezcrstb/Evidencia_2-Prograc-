@@ -1,0 +1,3 @@
+Opción seleccionada: 4
+Serie Fibonacci: Términos=10, Serie=0 1 1 2 3 5 8 13 21 34
+Opción seleccionada: 6

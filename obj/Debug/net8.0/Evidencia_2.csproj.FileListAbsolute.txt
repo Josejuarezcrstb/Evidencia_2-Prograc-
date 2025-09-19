@@ -1,0 +1,14 @@
+/home/joe/prograC#/UANL/Evidencia_2/bin/Debug/net8.0/Evidencia_2
+/home/joe/prograC#/UANL/Evidencia_2/bin/Debug/net8.0/Evidencia_2.deps.json
+/home/joe/prograC#/UANL/Evidencia_2/bin/Debug/net8.0/Evidencia_2.runtimeconfig.json
+/home/joe/prograC#/UANL/Evidencia_2/bin/Debug/net8.0/Evidencia_2.dll
+/home/joe/prograC#/UANL/Evidencia_2/bin/Debug/net8.0/Evidencia_2.pdb
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.GeneratedMSBuildEditorConfig.editorconfig
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.AssemblyInfoInputs.cache
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.AssemblyInfo.cs
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.csproj.CoreCompileInputs.cache
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.dll
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/refint/Evidencia_2.dll
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.pdb
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/Evidencia_2.genruntimeconfig.cache
+/home/joe/prograC#/UANL/Evidencia_2/obj/Debug/net8.0/ref/Evidencia_2.dll
